@@ -3,7 +3,7 @@
     "title": "APOSTILAS",
     "developer": "Lorenzo Bianchi",
     "subtitle": "Aprenda no seu ritmo com materiais organizados e práticos.",
-    "logo": "/images/play%20store.png",
+    "logo": "/imagens/play%20store.png",
     "ctaText": "Conheça o aplicativo",
     "ctaLink": "#informacoes"
   },
@@ -11,29 +11,29 @@
     {
       "title": "Apostilas Digitais",
       "description": "Acesse materiais educacionais com praticidade.",
-      "imageUrl": "/images/apostila%20img.jpg"
+      "imageUrl": "/imagens/apostila%20img.jpg"
     },
     {
       "title": "Questões Comentadas",
       "description": "Estude com questões comentadas.",
-      "imageUrl": "/screenshots/ap2.jpg"
+      "imageUrl": "/scren/ap2.jpg"
     }
   ],
   "screenshots": [
     {
-      "src": "/screenshots/ap.jpg",
+      "src": "/scren/ap.jpg",
       "alt": "Apresentação 1"
     },
     {
-      "src": "/screenshots/ap2.jpg",
+      "src": "/scren/ap2.jpg",
       "alt": "Apresentação 2"
     },
     {
-      "src": "/screenshots/ap%203.jpg",
+      "src": "/scren/ap%203.jpg",
       "alt": "Apresentação 3"
     },
     {
-      "src": "/screenshots/ap4.jpg",
+      "src": "/scren/ap4.jpg",
       "alt": "Apresentação 4"
     }
   ]
