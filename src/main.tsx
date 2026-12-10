@@ -38,7 +38,7 @@ function App() {
       <header className="border-b border-gray-200">
         <div className="max-w-[1120px] mx-auto h-16 px-6 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <BookOpen size={26} className="text-[#01875f]" />
+            <img src="/imagens/play store.png" className="w-12 h-12 object-contain" alt="Logo" />
             <span className="font-semibold text-lg">
               APOSTILAS
             </span>
