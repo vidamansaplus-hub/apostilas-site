@@ -40,7 +40,7 @@ function App() {
           <div className="flex items-center gap-3">
             <img src="/imagens/play store.png" className="w-12 h-12 object-contain" alt="Logo" />
             <span className="font-semibold text-lg">
-              APOSTILAS
+             Google Play Store 
             </span>
           </div>
           <a href="#informacoes">
