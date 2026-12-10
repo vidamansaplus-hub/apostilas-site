@@ -1,24 +1,40 @@
 {
   "hero": {
     "title": "APOSTILAS",
+    "developer": "Lorenzo Bianchi",
     "subtitle": "Aprenda no seu ritmo com materiais organizados e práticos.",
-    "ctaText": "Baixe na Play Store",
-    "ctaLink": "https://play.google.com/store/apps/details?id=com.apostilas.app"
+    "logo": "/images/play%20store.png",
+    "ctaText": "Conheça o aplicativo",
+    "ctaLink": "#informacoes"
   },
   "features": [
     {
       "title": "Apostilas Digitais",
-      "description": "Acesse suas apostilas a qualquer lugar, offline ou online.",
-      "imageUrl": "/images/feature-apostilas.png"
+      "description": "Acesse materiais educacionais com praticidade.",
+      "imageUrl": "/images/apostila%20img.jpg"
     },
     {
       "title": "Questões Comentadas",
-      "description": "Resolva questões com comentários detalhados.",
-      "imageUrl": "/images/feature-questoes.png"
+      "description": "Estude com questões comentadas.",
+      "imageUrl": "/screenshots/ap2.jpg"
     }
   ],
   "screenshots": [
-    { "src": "/screenshots/screenshot-1.png", "alt": "Tela inicial" },
-    { "src": "/screenshots/screenshot-2.png", "alt": "Tela de questões" }
+    {
+      "src": "/screenshots/ap.jpg",
+      "alt": "Apresentação 1"
+    },
+    {
+      "src": "/screenshots/ap2.jpg",
+      "alt": "Apresentação 2"
+    },
+    {
+      "src": "/screenshots/ap%203.jpg",
+      "alt": "Apresentação 3"
+    },
+    {
+      "src": "/screenshots/ap4.jpg",
+      "alt": "Apresentação 4"
+    }
   ]
 }
