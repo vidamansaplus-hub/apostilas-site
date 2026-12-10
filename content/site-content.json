@@ -1,0 +1,24 @@
+{
+  "hero": {
+    "title": "APOSTILAS",
+    "subtitle": "Aprenda no seu ritmo com materiais organizados e práticos.",
+    "ctaText": "Baixe na Play Store",
+    "ctaLink": "https://play.google.com/store/apps/details?id=com.apostilas.app"
+  },
+  "features": [
+    {
+      "title": "Apostilas Digitais",
+      "description": "Acesse suas apostilas a qualquer lugar, offline ou online.",
+      "imageUrl": "/images/feature-apostilas.png"
+    },
+    {
+      "title": "Questões Comentadas",
+      "description": "Resolva questões com comentários detalhados.",
+      "imageUrl": "/images/feature-questoes.png"
+    }
+  ],
+  "screenshots": [
+    { "src": "/screenshots/screenshot-1.png", "alt": "Tela inicial" },
+    { "src": "/screenshots/screenshot-2.png", "alt": "Tela de questões" }
+  ]
+}
