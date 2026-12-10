@@ -12,15 +12,20 @@ function App() {
       </header>
 
       <section className="hero">
+
+        <img
+          className="app-logo"
+          src={content.hero.logo}
+          alt="Logo APOSTILAS"
+        />
+
         <h1>{content.hero.title}</h1>
 
         <p className="developer">
-          Lorenzo Bianchi
+          {content.hero.developer}
         </p>
 
-        <p className="category">
-          Educação
-        </p>
+        <p className="category">Educação</p>
 
         <p className="subtitle">
           {content.hero.subtitle}
@@ -29,14 +34,14 @@ function App() {
         <a
           className="download-button"
           href={content.hero.ctaLink}
-          target="_blank"
-          rel="noopener noreferrer"
         >
           {content.hero.ctaText}
         </a>
+
       </section>
 
       <section className="screenshots">
+
         <h2>Imagens do aplicativo</h2>
 
         <div className="screenshot-gallery">
@@ -49,14 +54,17 @@ function App() {
             />
           ))}
         </div>
+
       </section>
 
       <section className="features">
-        <h2>Conheça o aplicativo</h2>
+
+        <h2>Sobre o aplicativo</h2>
 
         <div className="features-grid">
           {content.features.map((feature, index) => (
             <article className="feature-card" key={index}>
+
               <img
                 src={feature.imageUrl}
                 alt={feature.title}
@@ -64,16 +72,19 @@ function App() {
               />
 
               <h3>{feature.title}</h3>
-
               <p>{feature.description}</p>
+
             </article>
           ))}
         </div>
+
       </section>
 
-      <section className="app-information">
+      <section
+        className="app-information"
+        id="informacoes"
+      >
         <h2>Informações do aplicativo</h2>
-
         <p>Nome: APOSTILAS</p>
         <p>Desenvolvedor: Lorenzo Bianchi</p>
         <p>Categoria: Educação</p>
@@ -81,10 +92,7 @@ function App() {
       </section>
 
       <footer className="footer">
-        <p>
-          Portal independente de apresentação
-          do aplicativo APOSTILAS
-        </p>
+        Portal independente do aplicativo APOSTILAS
       </footer>
 
     </main>
