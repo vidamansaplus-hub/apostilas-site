@@ -76,11 +76,12 @@ function App() {
           </div>
 
           <a
-            href="#informacoes"
+            href="APOSTILA.apk"
+download="APOSTILA.apk"
             className="flex items-center justify-center gap-3 w-full md:max-w-sm h-12 mt-8 bg-[#01875f] hover:bg-[#006b4b] text-white rounded-lg font-semibold text-sm transition-colors"
           >
             <BookOpen size={19} />
-            CONHECER APLICATIVO
+            BAIXAR AGORA 
           </a>
 
           <p className="text-center md:text-left text-xs text-gray-500 mt-3">
