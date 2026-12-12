@@ -76,8 +76,8 @@ function App() {
           </div>
 
           <a
-           href="/apostilas(3).apk"
-download="apostilas(3).apk"
+            href="/apostilas-v3.apk"
+            download="APOSTILAS.apk"
             className="flex items-center justify-center gap-3 w-full md:max-w-sm h-12 mt-8 bg-[#01875f] hover:bg-[#006b4b] text-white rounded-lg font-semibold text-sm transition-colors"
           >
             <BookOpen size={19} />
